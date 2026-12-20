@@ -2,7 +2,7 @@
 <img src="https://www.gitskins.com/readme-assets/resume-wave.svg" width="100%" alt="" />
 <h1>Ashish Pathak</h1>
 <p><b>Software Engineer. I write code, break things, and occasionally fix them</b></p>
-<p><a href="https://github.com/DenverCoder1/readme-typing-svg"><img src="https://readme-typing-svg.demolab.com/?font=JetBrains+Mono&weight=600&size=22&duration=3000&pause=1000&color=A78BFA&center=true&vCenter=true&width=720&lines=Python%20%C2%B7%20C%2B%2B%20%C2%B7%20Jupyter%20Notebook%20%C2%B7%20JavaScript" alt="" /></a></p>
+<p><a href="https://github.com/DenverCoder1/readme-typing-svg"><img src="https://readme-typing-svg.demolab.com/?font=JetBrains+Mono&weight=600&size=22&duration=3000&pause=1000&color=A78BFA&center=true&vCenter=true&width=720&lines=Python%20%C2%B7%20C%2B%2B%20%C2%B7%20C%20%20%C2%B7%20MySQL" alt="" /></a></p>
 <p><img src="https://img.shields.io/badge/Location-Kolkata_%2C_West_Bengal-4c1d95?style=flat&amp;labelColor=1e1b4b&amp;logo=googlemaps&amp;logoColor=white" alt="Location: Kolkata , West Bengal" /></p>
 <p><a href="https://github.com/asura12"><img src="https://img.shields.io/badge/GitHub-Follow-24292f?style=for-the-badge&amp;labelColor=1e1b4b&amp;logo=github&amp;logoColor=white" alt="GitHub: Follow" /></a></p>
 <p><img src="https://komarev.com/ghpvc/?username=asura12&label=Profile%20views&color=7c3aed&style=flat" alt="Profile views" />
@@ -15,7 +15,7 @@
 <table>
 <tbody>
 <tr><td align="left"><b>Based in</b></td><td align="left">Kolkata , West Bengal</td></tr>
-<tr><td align="left"><b>Core stack</b></td><td align="left">Python · C++ </td></tr>
+<tr><td align="left"><b>Core stack</b></td><td align="left">Python , C++ , C </td></tr>
 <tr><td align="left"><b>On GitHub</b></td><td align="left">33 repositories · 2 stars · 492 contributions this year</td></tr>
 </tbody>
 </table>
